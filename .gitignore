@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secretos y configuración local
+.env
+.env.*
+
+# Cachés y modelos locales (pesados y privados)
+.hf-cache/
+*.db
+*.sqlite3
+*.log
